@@ -1,0 +1,10 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Archivos de datos generados en tus pruebas
+*.csv
+*.json
